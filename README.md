@@ -1,3 +1,8 @@
+## Context
+
+PhasQ turns Sentinel-1 radar data into soil moisture and drought indicators for agriculture
+(early warning, field-level monitoring). This engine is the computational core:
+deterministic physics, no generative AI in the numbers. Website: phasq.tech
 # phasq-engine
 
 Python FastAPI fyzikální SAR analytický engine pro PhasQ. Bere Sentinel-1 data,
